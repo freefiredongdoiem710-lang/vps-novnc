@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://wma-participating-perfectly-ice.trycloudflare.com/vnc.html
+URL       : https://reduced-petite-faculty-seasonal.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-12-03 17:03:06
+Created   : 2026-12-04 10:06:24
 =======================================================

@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://left-deer-slideshow-rec.trycloudflare.com/vnc.html
+URL       : https://trigger-cities-clothing-wed.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-12-05 05:37:40
+Created   : 2026-12-05 18:37:45
 =======================================================
